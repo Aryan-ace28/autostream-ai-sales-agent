@@ -19,6 +19,10 @@ The agent interacts with users through a chat interface and performs the followi
 The system is designed to behave like a structured AI workflow rather than a simple chatbot.
 
 ---
+## Live Demo
+
+You can try the application here:  
+https://autostream-ai-sales-agent-ekg5qqkxg7pz3rfxaw8fyn.streamlit.app/
 
 ## How to Run the Project
 
