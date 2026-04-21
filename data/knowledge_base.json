@@ -1,0 +1,69 @@
+{
+  "company": {
+    "name": "AutoStream",
+    "tagline": "Automated video editing tools for content creators",
+    "description": "AutoStream is a SaaS platform that provides AI-powered video editing tools designed specifically for content creators. Our tools automate tedious editing tasks so creators can focus on what they do best — creating."
+  },
+  "plans": [
+    {
+      "name": "Basic",
+      "price": "$29/month",
+      "features": [
+        "10 videos per month",
+        "720p resolution",
+        "Email support",
+        "Free 7-day trial",
+        "Cancel anytime"
+      ]
+    },
+    {
+      "name": "Pro",
+      "price": "$79/month",
+      "features": [
+        "Unlimited videos",
+        "4K resolution",
+        "AI-powered captions",
+        "24/7 priority support",
+        "Free 7-day trial",
+        "Cancel anytime"
+      ]
+    }
+  ],
+  "policies": {
+    "refunds": "No refunds after 7 days of purchase.",
+    "support": "24/7 support is available only on the Pro plan. Basic plan includes email support only.",
+    "trial": "Both plans include a free 7-day trial. No credit card required to start.",
+    "cancellation": "You can cancel your subscription anytime with no penalties."
+  },
+  "supported_platforms": [
+    "YouTube",
+    "Instagram",
+    "TikTok",
+    "Twitter/X",
+    "LinkedIn"
+  ],
+  "supported_file_formats": [
+    "MP4",
+    "MOV",
+    "AVI",
+    "MKV"
+  ],
+  "faq": [
+    {
+      "question": "What is AutoStream?",
+      "answer": "AutoStream is an AI-powered video editing SaaS platform built for content creators. We automate editing workflows so you can publish faster across all major platforms."
+    },
+    {
+      "question": "Which plan should I choose?",
+      "answer": "If you're just starting out or produce fewer than 10 videos a month, the Basic plan at $29/month is perfect. For professional creators who need unlimited videos, 4K quality, and AI captions, the Pro plan at $79/month is the best value."
+    },
+    {
+      "question": "Can I switch plans later?",
+      "answer": "Yes! You can upgrade or downgrade your plan at any time. Changes take effect at the start of your next billing cycle."
+    },
+    {
+      "question": "What platforms can I export to?",
+      "answer": "AutoStream supports direct export to YouTube, Instagram, TikTok, Twitter/X, and LinkedIn with platform-optimized formatting."
+    }
+  ]
+}
